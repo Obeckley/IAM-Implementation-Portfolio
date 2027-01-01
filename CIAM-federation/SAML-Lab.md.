@@ -1,0 +1,5 @@
+# Salesforce SAML SSO Lab
+
+I configured Auth0 as the identity provider and Salesforce as the service provider for SP-initiated SSO.
+I established certificate trust, matched the test user’s Federation ID to Auth0’s NameID, and verified successful sign-in.
+I used SAML-tracer to inspect the assertion and redacted identifying values from the screenshot.
